@@ -1,0 +1,5 @@
+.env
+*.log
+.openclaw-secrets
+docker-data/
+openclawd.exe
