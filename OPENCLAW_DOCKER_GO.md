@@ -4,7 +4,7 @@
 
 - Все управление через Go CLI: `openclawd.exe`
 - Gateway работает строго в Docker
-- Основная модель: `google/gemini-2.5-flash`
+- Основная модель: `google/gemini-3.5-flash`
 - Локальные модели не используются
 - Shell-скриптов в проекте нет
 

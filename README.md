@@ -6,7 +6,7 @@
 
 - Docker container: `client4business-openclaw-gateway`
 - Provider: Google
-- Model: `google/gemini-2.5-flash`
+- Model: `google/gemini-3.5-flash`
 - Telegram bot: `@kanna_openclaw_test_bot`
 - Config: `docker-data/openclaw/openclaw.json`
 - Secrets: `.env`
@@ -78,8 +78,8 @@ allowFrom: ["*"]
 1. `.\openclawd.exe status`
 2. `docker ps`, где контейнер `client4business-openclaw-gateway` healthy
 3. Telegram-личку с ботом: сообщение и ответ ассистента
-4. Коротко сказать: OpenClaw поднят через Docker, управление сделано на Go, модель Google Gemini 2.5 Flash, Telegram подключен как публичный DM-бот без pairing.
+4. Коротко сказать: OpenClaw поднят через Docker, управление сделано на Go, модель Google Gemini 3.5 Flash, Telegram подключен как публичный DM-бот без pairing.
 
 ## Текст сдачи
 
-> Развернул OpenClaw на Windows через Docker. Управление запуском, конфигурацией и проверками сделал через Go CLI `openclawd.exe`. В качестве AI-провайдера использовал Google Gemini `google/gemini-2.5-flash`, ключ хранится в `.env`, Telegram-бот подключен через `channels.telegram` с `dmPolicy: "open"` для публичных личных сообщений. Основная сложность была в настройке provider-конфига OpenClaw и Docker Gateway auth; после настройки Gateway работает как healthy Docker container.
+> Развернул OpenClaw на Windows через Docker. Управление запуском, конфигурацией и проверками сделал через Go CLI `openclawd.exe`. В качестве AI-провайдера использовал Google Gemini `google/gemini-3.5-flash`, ключ хранится в `.env`, Telegram-бот подключен через `channels.telegram` с `dmPolicy: "open"` для публичных личных сообщений. Основная сложность была в настройке provider-конфига OpenClaw и Docker Gateway auth; после настройки Gateway работает как healthy Docker container.
